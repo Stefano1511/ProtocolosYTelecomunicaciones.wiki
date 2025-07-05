@@ -14,4 +14,26 @@
 
 ## Descripción de los protocolos más comunes
 
-## Protocolos y su relación por capa (OSI + TCP/IP)
+## Protocolos y su ubicación en el modelo de red (OSI + TCP/IP)
+
+# Direccionamiento en redes
+
+## IP
+
+## IP privada
+
+## IP pública
+
+
+# Seguridad de red
+
+## Firewall
+## Cifrado
+## Autenticación
+## VPN
+
+# Servicios de red
+
+## DHCP
+## DNS
+## NAT
