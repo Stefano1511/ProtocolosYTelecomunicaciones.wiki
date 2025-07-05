@@ -12,7 +12,7 @@
 ## Adquisición tridimensional
 
 
-# Estándares de comunicación
+# Estándares y sistemas de información biomédica
 ## DICOM
 
 ## HL7
