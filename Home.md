@@ -5,6 +5,6 @@ Bienvenidos al curso de Protocolos y Telecomunicaciones. El material desarrollad
 # Contenido
 | Título | Enlace |
 |--------|--------|
-| Información Médica| [Link](Información Médica)|
+| Información Médica| [Link](Información-Médica)|
 | Introducción a las redes y sistemas de información| [Link](Introducción a las redes y sistemas de información)
 | Fundamentos de telecomunicaciones| [Link](Fundamentos de telecomunicaciones)|
