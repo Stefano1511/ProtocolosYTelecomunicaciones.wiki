@@ -1,12 +1,12 @@
-#Representación de datos
+# Representación de datos
 
-#Adquisición de datos
+# Adquisición de datos
 
-#Comunicación
+# Comunicación
 
-#Sistemas de adquisición de información biomédica
+# Sistemas de adquisición de información biomédica
 
-#Estándares de comunicación
-##DICOM
+# Estándares de comunicación
+## DICOM
 
-##HL7
+## HL7
