@@ -13,24 +13,19 @@
 - Presentación  
 - Comunicación  
 
-Conceptos clave:
-- Transductor  
-- Señal analógica  
-- Ancho de banda  
-- Digitalización  
-- Sistemas de información médica  
+La información médica se construye a partir de señales físicas que son capturadas, procesadas y utilizadas para la toma de decisiones clínicas.
 
 ---
 
 # La información médica
 
-- La medicina es una práctica científica.  
-- Toma decisiones informadas basadas en datos cuantificables y medibles.  
+- La medicina es una práctica científica basada en evidencia.  
+- La toma de decisiones se fundamenta en datos medibles y verificables.
 
-## Conceptos clave
-- **Dato**: unidad básica sin procesar  
-- **Información**: dato interpretado con contexto  
-- **Conocimiento**: información utilizada para toma de decisiones  
+## Marco conceptual
+- **Dato**: medición aislada (ej. temperatura = 37°C)  
+- **Información**: dato interpretado en contexto clínico  
+- **Conocimiento**: integración de información para diagnóstico o tratamiento  
 
 ## Tipos de información médica
 - Historiales clínicos  
@@ -39,294 +34,270 @@ Conceptos clave:
 - Medicación  
 - Resultados  
 
-## Sistemas asociados
-- EHR (Electronic Health Record)  
-- EMR (Electronic Medical Record)  
-
 ---
 
 # Redes de información
 
 Las redes permiten que la información trascienda en tiempo y espacio.
 
+## Fundamento teórico
+Una red es un sistema de interconexión que permite la transmisión de señales entre nodos mediante un medio físico o lógico.
+
 ## Funciones:
 - Transporte de información  
 - Almacenamiento  
 - Procesamiento automatizado  
-
-## Conceptos clave
-- **Latencia**: tiempo de transmisión  
-- **Throughput**: tasa efectiva de datos  
-- **Disponibilidad**: acceso continuo al sistema  
-- **Interoperabilidad**: capacidad de sistemas distintos de comunicarse  
 
 ---
 
 # Procesos fundamentales
 
 ## Representación
-- Definir cómo se representa la información  
 
-Incluye:
-- Formato físico  
-- Sensibilidad  
-- Resolución  
+La representación define cómo una magnitud física o fenómeno es codificado en una forma manipulable.
 
-## Conceptos clave
-- **Resolución**: mínima variación detectable  
-- **Precisión**: cercanía al valor real  
-- **Exactitud**: consistencia de medición  
-- **Cuantización**: discretización en niveles  
+### Fundamento teórico
+Toda representación implica:
+- **Modelo**: abstracción de la realidad  
+- **Codificación**: asignación de símbolos o valores  
+- **Resolución**: nivel de detalle  
+
+Una mala representación implica pérdida de información relevante.
 
 ---
 
 ## Adquisición
-- La señal es la unidad mínima de información  
 
-## Conceptos clave
-- **Sensor**: detecta magnitud física  
-- **Transductor**: convierte energía  
-- **Ruido**: perturbación no deseada  
-- **Relación señal-ruido (SNR)**  
+Proceso mediante el cual una magnitud física es convertida en una señal medible.
 
-Principios físicos:
-- Eléctricos  
-- Térmicos  
-- Ópticos  
-- Mecánicos  
+### Fundamento teórico
+- La señal es una **función de una o más variables independientes** (tiempo, espacio).  
+- La adquisición está limitada por:
+  - ruido  
+  - resolución del sensor  
+  - condiciones físicas  
 
 ---
 
 ## Transducción
-- Conversión de magnitudes físicas a señales  
 
-## Conceptos clave
-- **Linealidad**  
-- **Sensibilidad del transductor**  
-- **Rango dinámico**  
+Proceso físico de conversión de energía de una forma a otra.
 
-Dominios:
-- Tiempo  
-- Espacio  
-- Frecuencia  
+### Fundamento teórico
+Un transductor cumple:
+- Principio físico de conversión (ej. piezoelectricidad)  
+- Transferencia de energía  
+- Generación de una señal proporcional a la magnitud original  
 
 ---
 
 ## Ejemplos de señales médicas
+
 - **1D**: ECG, EEG, EMG  
 - **2D**: Rayos X, Ultrasonido  
 - **3D**: MRI  
 
-## Conceptos clave
-- **Señales determinísticas vs aleatorias**  
-- **Señales estacionarias vs no estacionarias**  
+### Fundamento teórico
+Las señales pueden modelarse como:
+- determinísticas o aleatorias  
+- continuas o discretas  
+- estacionarias o no estacionarias  
 
 ---
 
 ## Presentación
-- Basada en percepción humana  
 
-## Conceptos clave
-- **Visualización**: mapping de datos a gráficos  
-- **Escalas de color (colormap)**  
-- **Contraste**  
+Transformación de datos en una forma perceptible para el usuario.
 
-### Tendencia:
-- Analógico → en disminución  
-- Digital → estándar actual  
+### Fundamento teórico
+La presentación implica:
+- **Mapeo**: datos → representación visual/auditiva  
+- **Percepción humana**: limitada en resolución y rango dinámico  
+- **Interpretabilidad**: claridad en la visualización  
 
 ---
 
 ## Comunicación
-- Basada en formato digital  
 
-## Conceptos clave
-- **Codificación**  
-- **Compresión (lossy / lossless)**  
-- **Protocolos (TCP/IP, DICOM)**  
-- **Seguridad (cifrado, autenticación)**  
+Transferencia de información entre sistemas.
 
-Uso de:
-- PACS (Picture Archiving and Communication System)  
+### Fundamento teórico
+Toda comunicación requiere:
+- **Emisor**  
+- **Canal**  
+- **Receptor**  
+
+Y está afectada por:
+- ruido  
+- interferencia  
+- limitaciones de ancho de banda  
 
 ---
 
 # Red de computadoras subyacente
 
-- Soporte de sistemas médicos  
+Infraestructura que soporta los sistemas de información médica.
 
-## Componentes:
-- Nodos  
-- Medios de transmisión  
+### Fundamento teórico
+Una red se modela como un grafo:
+- nodos (dispositivos)  
+- enlaces (canales de comunicación)  
 
-## Conceptos clave
-- **Topologías de red**  
-- **Modelo OSI**  
-- **Protocolos de comunicación**  
+El rendimiento depende de:
+- capacidad del canal  
+- latencia  
+- confiabilidad  
 
 ---
 
 # El transductor
 
-- Dispositivo que transforma energía  
+Dispositivo que convierte energía de un dominio físico a otro.
 
-## Tipos:
-- Entrada: energía → señal eléctrica  
-- Salida: señal eléctrica → otra forma de energía  
-
-## Conceptos clave
-- **Efecto piezoeléctrico**  
-- **Impedancia acústica**  
-- **Acoplamiento de energía**  
+### Fundamento teórico
+- Basado en leyes físicas (ej. efecto piezoeléctrico)  
+- Tiene características:
+  - sensibilidad  
+  - rango dinámico  
+  - respuesta en frecuencia  
 
 ---
 
 ## Ejemplo: Transductor de ultrasonido
-- Emite y recibe ondas mecánicas  
-- Convierte información en señal eléctrica  
 
-## Conceptos clave
-- **Frecuencia central**  
-- **Resolución axial y lateral**  
-- **Atenuación**  
+- Emite ondas mecánicas  
+- Recibe ecos reflejados  
+- Convierte energía acústica en eléctrica  
 
-Elemento clave:
-- Cristales piezoeléctricos  
+### Fundamento teórico
+- Basado en **propagación de ondas**  
+- Interacción con tejidos:
+  - reflexión  
+  - refracción  
+  - atenuación  
 
 ---
 
 # Señal analógica
 
-- Definida en tiempo continuo  
+Señal definida en tiempo continuo y con amplitud continua.
 
-## Tipos:
-- Continua (DC)  
-- Alterna (AC)  
+### Fundamento teórico
+Una señal analógica puede expresarse como:
+- función continua \( x(t) \)
 
-## Conceptos clave
-- **Frecuencia**  
-- **Amplitud**  
-- **Fase**  
-
-## Ejemplos:
-- Sonido  
-- Luz  
-- Temperatura  
-- Corriente  
+Propiedades:
+- amplitud  
+- frecuencia  
+- fase  
 
 ---
 
 # Digitalización de señales
 
-## Proceso:
+Proceso de convertir una señal analógica en digital.
+
+## Etapas:
 1. Muestreo  
 2. Cuantización  
 3. Codificación  
 
-## Conceptos clave
-- **Teorema de Nyquist**  
-- **Frecuencia de muestreo**  
-- **Alias**  
+### Fundamento teórico
+- El muestreo convierte tiempo continuo → discreto  
+- La cuantización convierte amplitud continua → discreta  
+
+---
+
+## Teorema de muestreo (Nyquist)
+
+:contentReference[oaicite:0]{index=0}
+
+Si no se cumple:
+- ocurre aliasing (distorsión irreversible)
 
 ---
 
 # Ancho de banda de una señal
 
-Concepto: rango de frecuencias donde la señal tiene energía significativa.
+Rango de frecuencias donde la señal tiene energía significativa.
+
+### Fundamento teórico
+El ancho de banda está directamente relacionado con:
+- la cantidad de información  
+- la capacidad de transmisión  
+
+---
+
+## Interpretaciones
+
+- **Espectral**: soporte de \( S(f) \)  
+- **Energética**: región donde se concentra la energía  
+- **Operativa**: rango útil para un sistema  
+
+---
 
 ## Tipos
 
-### 1. RMS
-- Relacionado con la desviación estándar espectral  
+### -3 dB
+- Punto donde la potencia cae al 50%  
 
-### 2. Equivalente rectangular
-- Área equivalente del espectro  
-- También llamado *noise bandwidth*  
+### RMS
+- Medida basada en dispersión espectral  
 
-### 3. Criterio -3 dB
-- Frecuencia donde la potencia cae al 50%  
-
-### 4. Ancho de banda fraccional
-- Proporción de energía contenida  
-
-## Conceptos clave
-- **Espectro de potencia S(f)**  
-- **Densidad espectral**  
-- **Filtro pasabanda**  
+### Equivalente rectangular
+- Aproximación energética  
 
 ---
 
 # Cloud Computing
 
-## Definición
-Entrega de recursos de TI bajo demanda vía Internet.
+Modelo de provisión de recursos computacionales bajo demanda.
 
-## Características
-- Escalabilidad  
-- Pago por uso  
-- Acceso remoto  
-
----
-
-## Modelos de servicio
-
-- **SaaS**: software listo para usar  
-- **PaaS**: entorno de desarrollo  
-- **IaaS**: infraestructura virtual  
-
-## Conceptos clave
-- **Virtualización**  
-- **Elasticidad**  
-- **Multi-tenancy**  
+### Fundamento teórico
+Se basa en:
+- virtualización  
+- abstracción de hardware  
+- acceso remoto  
 
 ---
 
 # Sistema operativo
 
-- Gestiona recursos del hardware  
+Software que administra recursos del sistema.
 
-## Funciones:
-- Gestión de memoria  
-- Gestión de procesos  
-- Gestión de dispositivos  
+### Fundamento teórico
+Actúa como intermediario entre:
+- hardware  
+- aplicaciones  
 
-## Conceptos clave
-- **Kernel**  
-- **Drivers**  
-- **Interfaz usuario (CLI / GUI)**  
+Funciones:
+- gestión de procesos  
+- gestión de memoria  
+- control de dispositivos  
 
 ---
 
-## Sistema operativo como gestor
+# Sistema operativo como gestor
 
-- Permite ejecución concurrente  
-- Abstrae hardware  
-
-## Conceptos clave
-- **Multitarea**  
-- **Planificación (scheduling)**  
-- **Sincronización**  
+### Fundamento teórico
+El sistema operativo resuelve:
+- concurrencia  
+- asignación de recursos  
+- aislamiento entre procesos  
 
 ---
 
 # Linux y distribuciones
 
-- Basado en núcleo Linux  
+Sistema basado en núcleo Linux.
 
-## Ejemplos:
-- Ubuntu  
-- Fedora  
-- Linux Mint  
-- Raspbian  
-
-## Conceptos clave
-- **Software libre**  
-- **Distribución (distro)**  
-- **Gestión de paquetes**  
+### Fundamento teórico
+- arquitectura modular  
+- software libre  
+- adaptabilidad a distintos sistemas  
 
 ---
 
 # Referencias
 - Null & Lobur (2014)  
 - Scholtz (1972)  
-- Recursos web sobre cloud computing  
