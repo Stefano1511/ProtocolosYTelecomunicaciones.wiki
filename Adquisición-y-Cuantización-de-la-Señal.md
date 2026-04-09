@@ -46,3 +46,11 @@ Está asociado estrictamente a la frecuencia de muestreo.
 La cuantización es el proceso en donde la amplitud de la señal continua es convertida a señal digital. Este valor está limitado a un
 número finito de un conjunto de valores.
 
+### Muestreo
+
+La cantidad de muestras que se deben adquirir por segundo es determinada por la frecuencia de muestreo (𝐹𝑠). Este valor debe ser lo suficientemente grande para adquirir todas las frecuencias de la señal, es por ello que debe de cumplir el criterio de Nyquist el cual establece lo siguiente:
+
+𝐹𝑠 ≥ 2𝐹𝑚𝑎𝑥
+Donde 𝐹𝑚𝑎𝑥 es la frecuencia con mayor velocidad de la señal.
+
+El no satisfacer esta condición generará aliasing
