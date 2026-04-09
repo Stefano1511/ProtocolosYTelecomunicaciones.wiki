@@ -34,3 +34,14 @@ El propósito general de esta etapa es dar el mejor escenario entre señales con
 con el conversor analógico-digital (ADC)
 
 ## Conversión analógico-digital
+
+Es un dispositivo que transforma una señal en tiempo continúo adquirida con un transductor a una señal digital que pueda ser representada en una computadora.
+
+Este proceso involucra dos estapas importantes: el muestreo y la cuantización.
+
+El muestreo es la cantidad de muestras que se toman por segundos.
+
+Está asociado estrictamente a la frecuencia de muestreo.
+
+La cuantización es el proceso en donde la amplitud de la señal continua es convertida a señal digital. Este valor está limitado a un
+número finito de un conjunto de valores.
