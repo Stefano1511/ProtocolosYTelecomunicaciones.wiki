@@ -11,6 +11,20 @@ El proceso de digitalización se realiza a través de las siguientes <etapas:
 
 ## Transducción de la señal
 
+Es la conversión de un tipo de energía a otro tipo de energía.
+
+La codificación en una computadora solo puede realizarse actravés de energía eléctrica; por tanto, las señales deben
+convertirse en voltaje analógico.
+
+Los transductores son específicos para cada tipo señal
+
+Ejemplos:
+
+* Electrodos ECG → actividad cardíaca → señal eléctrica
+* Electrodos EEG → actividad cerebral → señal eléctrica
+* Sensor de presión → presión arterial → voltaje
+* Termistor → temperatura corporal → resistencia/voltaje
+
 ## Acondicionamiento analógico
 
 ## Conversión analógico-digital
