@@ -54,4 +54,8 @@ La cantidad de muestras que se deben adquirir por segundo es determinada por la 
 
 Donde 𝐹𝑚𝑎𝑥 es la frecuencia con mayor velocidad de la señal.
 
-El no satisfacer esta condición generará aliasing
+El no satisfacer esta condición generará aliasing.
+
+En la práctica, se puede evitar el aliasing utilizando un filtro pasabajos antes del proceso de muestreo.
+
+Este filtro es particularmente útil y debe utilizarse debido a que su función, además de ser anti-aliasing, es la de eliminar el ruido de la señal que se genere en las altas frecuencias y que posteriormente pasaría a bajas frecuencias.
