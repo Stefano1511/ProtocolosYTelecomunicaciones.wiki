@@ -45,3 +45,4 @@ Está asociado estrictamente a la frecuencia de muestreo.
 
 La cuantización es el proceso en donde la amplitud de la señal continua es convertida a señal digital. Este valor está limitado a un
 número finito de un conjunto de valores.
+
