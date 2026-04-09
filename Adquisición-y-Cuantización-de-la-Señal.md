@@ -59,3 +59,13 @@ El no satisfacer esta condición generará aliasing.
 En la práctica, se puede evitar el aliasing utilizando un filtro pasabajos antes del proceso de muestreo.
 
 Este filtro es particularmente útil y debe utilizarse debido a que su función, además de ser anti-aliasing, es la de eliminar el ruido de la señal que se genere en las altas frecuencias y que posteriormente pasaría a bajas frecuencias.
+
+### Cuantización
+
+Si se desea realizar la conversión de alguna muestra, se debe normalizar el valor a cuantizar. Por ejemplo, si la señal analógica generada es de 7.1 V la ecuación a realizar es la siguiente:
+
+7.1 / 0.625 V = 11.36
+
+Dado que no es posible tener valores decimales en los niveles de cuantización, se aplica un redondeo simple. Por lo que el valor de 7.1 V corresponde al nivel de cuantización 11. Por tanto, el valor analógico leído como 7.1 V, sería almacenado como el voltaje 6.875 V.
+
+Esto inevitablemente genera lo que se conoce como **error de cuantización**.
