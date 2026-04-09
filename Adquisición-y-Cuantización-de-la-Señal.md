@@ -16,7 +16,7 @@ Es la conversión de un tipo de energía a otro tipo de energía.
 La codificación en una computadora solo puede realizarse actravés de energía eléctrica; por tanto, las señales deben
 convertirse en voltaje analógico.
 
-Los transductores son específicos para cada tipo señal
+Los transductores son específicos para cada tipo señal.
 
 Ejemplos:
 
@@ -26,5 +26,11 @@ Ejemplos:
 * Termistor → temperatura corporal → resistencia/voltaje
 
 ## Acondicionamiento analógico
+Es el proceso de acondicionamiento de la señal.
+
+Este proceso está relacionado con la amplificación y filtrado de la señal analógica adquirida por un transductor.
+
+El propósito general de esta etapa es dar el mejor escenario entre señales con baja amplitud y ancho de banda limitado
+con el conversor analógico-digital (ADC)
 
 ## Conversión analógico-digital
