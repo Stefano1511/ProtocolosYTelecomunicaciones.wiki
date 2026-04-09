@@ -5,8 +5,12 @@ conversión desde el fenómeno real que se desea adquirir hasta elvalmacenamient
 
 El proceso de digitalización se realiza a través de las siguientes <etapas:
 
-1. Signal Transduction
-2. Analog conditioning
-3. Analog-to-digital conversion
+1. Transducción de la señal
+2. Acondicionamiento analógico
+3. Conversión analógico-digital
 
-## Signal Transduction
+## Transducción de la señal
+
+## Acondicionamiento analógico
+
+## Conversión analógico-digital
