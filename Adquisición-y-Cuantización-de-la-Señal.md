@@ -69,3 +69,10 @@ Si se desea realizar la conversión de alguna muestra, se debe normalizar el val
 Dado que no es posible tener valores decimales en los niveles de cuantización, se aplica un redondeo simple. Por lo que el valor de 7.1 V corresponde al nivel de cuantización 11. Por tanto, el valor analógico leído como 7.1 V, sería almacenado como el voltaje 6.875 V.
 
 Esto inevitablemente genera lo que se conoce como **error de cuantización**.
+
+
+### Error de cuantización
+
+Rango: El error de cuantización se ubica entre −∆/2 y ∆/2 donde ∆ es el tamaño del paso de cuantización. Esto debido a que el valor cuantizado es el centro de un intervalo de cuantización y el valor real recae en cualquier lugar del intervalo.
+
+Ruido de cuantización: El error de cuantización se considera a menudo como una forma de ruido de cuantización.
